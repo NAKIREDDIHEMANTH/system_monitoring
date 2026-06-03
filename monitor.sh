@@ -10,7 +10,7 @@ echo "-------Memory usage--------"
 free -h
 
 echo 
-echo "-------Disk usage----------"
+echo "-------Disk Free Space----------"
 df -h
 
 echo
@@ -21,4 +21,6 @@ echo
 echo "------system uptime--------"
 uptime
 
-
+echo
+echo"------Disk Usage-------"
+du -h
